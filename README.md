@@ -13,7 +13,7 @@
 
 - 🛠️ Mais de 3 anos de suporte técnico: hardware, Windows, Microsoft 365, redes e suporte remoto
 - 🔭 Desenvolvendo o **FPSMASTER**, um aplicativo para Windows que diagnostica e otimiza PCs para jogos (Go + PowerShell)
-- 🤖 Uso IA (Claude) para automatizar tarefas, escrever scripts e documentar soluções
+- 🤖 Uso IA para automatizar tarefas, escrever scripts e documentar soluções
 - 📍 Porto, Portugal · buscando oportunidades em IT Support / Helpdesk
 - 💼 [LinkedIn](https://www.linkedin.com/in/igor-miguel-ti/)
 
@@ -32,7 +32,7 @@
 | Projeto | Descrição |
 |---|---|
 | **FPSMASTER** *(em desenvolvimento, código privado)* | Otimizador de PC para Windows: diagnóstico, otimização, instalador, site e sistema de licenças |
-| [**CS2CLIPS-AUTOMATIC**](https://github.com/NerdFPS/CS2CLIPS-AUTOMATIC) | Skill para o agente de IA Claude Code que edita sozinha vídeos de destaques de CS2 (FFmpeg) |
+| [**CS2CLIPS-AUTOMATIC**](https://github.com/NerdFPS/CS2CLIPS-AUTOMATIC) | Skill para agente de IA que edita sozinha vídeos de destaques de CS2 (FFmpeg) |
 | [**Web Market**](https://github.com/NerdFPS/WebMarketing) | Loja virtual de supermercado (TCC do curso técnico): versão original em PHP + MySQL, reescrita em React + Node.js |
 
 ---
